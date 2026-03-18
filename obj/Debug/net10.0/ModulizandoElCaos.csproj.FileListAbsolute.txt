@@ -1,0 +1,14 @@
+C:\Users\ferre\Desktop\C#\ModulizandoElCaos\ModulizandoElCaos\bin\Debug\net10.0\ModulizandoElCaos.exe
+C:\Users\ferre\Desktop\C#\ModulizandoElCaos\ModulizandoElCaos\bin\Debug\net10.0\ModulizandoElCaos.deps.json
+C:\Users\ferre\Desktop\C#\ModulizandoElCaos\ModulizandoElCaos\bin\Debug\net10.0\ModulizandoElCaos.runtimeconfig.json
+C:\Users\ferre\Desktop\C#\ModulizandoElCaos\ModulizandoElCaos\bin\Debug\net10.0\ModulizandoElCaos.dll
+C:\Users\ferre\Desktop\C#\ModulizandoElCaos\ModulizandoElCaos\bin\Debug\net10.0\ModulizandoElCaos.pdb
+C:\Users\ferre\Desktop\C#\ModulizandoElCaos\ModulizandoElCaos\obj\Debug\net10.0\ModulizandoElCaos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ferre\Desktop\C#\ModulizandoElCaos\ModulizandoElCaos\obj\Debug\net10.0\ModulizandoElCaos.AssemblyInfoInputs.cache
+C:\Users\ferre\Desktop\C#\ModulizandoElCaos\ModulizandoElCaos\obj\Debug\net10.0\ModulizandoElCaos.AssemblyInfo.cs
+C:\Users\ferre\Desktop\C#\ModulizandoElCaos\ModulizandoElCaos\obj\Debug\net10.0\ModulizandoElCaos.csproj.CoreCompileInputs.cache
+C:\Users\ferre\Desktop\C#\ModulizandoElCaos\ModulizandoElCaos\obj\Debug\net10.0\ModulizandoElCaos.dll
+C:\Users\ferre\Desktop\C#\ModulizandoElCaos\ModulizandoElCaos\obj\Debug\net10.0\refint\ModulizandoElCaos.dll
+C:\Users\ferre\Desktop\C#\ModulizandoElCaos\ModulizandoElCaos\obj\Debug\net10.0\ModulizandoElCaos.pdb
+C:\Users\ferre\Desktop\C#\ModulizandoElCaos\ModulizandoElCaos\obj\Debug\net10.0\ModulizandoElCaos.genruntimeconfig.cache
+C:\Users\ferre\Desktop\C#\ModulizandoElCaos\ModulizandoElCaos\obj\Debug\net10.0\ref\ModulizandoElCaos.dll
